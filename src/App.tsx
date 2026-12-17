@@ -43,16 +43,16 @@ type EqualizerData = {
 // *** Data ***
 const equalizerData: EqualizerData = {
 	header: {
-		logo: "/assets/logo.svg",
+		logo: "./assets/logo.svg",
 		title: "We make your music sound extraordinary.",
 		description:
 			"A system audio equalizer specifically designed for Android and iOS. Freely tune the way your music sounds with a professional grade parametric EQ & volume mixer. Control bass, mids, treble, gain control, reverb, and more!",
-		pattern: "/assets/bg-pattern-1.svg",
+		pattern: "./assets/bg-pattern-1.svg",
 	},
 
 	main: {
-		appImage: "/assets/illustration-app.png",
-		pattern: "/assets/bg-pattern-2.svg",
+		appImage: "./assets/illustration-app.png",
+		pattern: "./assets/bg-pattern-2.svg",
 		title: "Premium EQ",
 		description:
 			"Get expert-level control with a robust equalizer, volume mixer, and spatial audio. Take your listening experience to a whole new level and access all our incredible features!",
@@ -67,19 +67,19 @@ const equalizerData: EqualizerData = {
 				id: "ios",
 				text: "iOS Download",
 				href: "#",
-				icon: "/assets/icon-apple.svg",
+				icon: "./assets/icon-apple.svg",
 			},
 			{
 				id: "android",
 				text: "Android Download",
 				href: "#",
-				icon: "/assets/icon-android.svg",
+				icon: "./assets/icon-android.svg",
 			},
 		],
 	},
 
 	footer: {
-		logo: "/assets/logo.svg",
+		logo: "./assets/logo.svg",
 		copyright: "All rights reserved © Equalizer 2021",
 		supportText:
 			"Have any problems? Contact us via social media or email us at",
