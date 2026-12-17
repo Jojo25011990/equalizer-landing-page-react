@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+	font-family: "IBM Plex Sans", sans-serif;
+}
+
+@media (max-width: 500px) {
+	body {
+		margin-block: 20px;
+	}
+}
