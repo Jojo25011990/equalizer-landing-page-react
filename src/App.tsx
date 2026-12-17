@@ -116,14 +116,14 @@ function App() {
 			<picture className="pointer-events-none absolute left-0 top-0 -z-10 w-full">
 				<source
 					media="(max-width: 450px)"
-					srcSet="/assets/bg-main-mobile.png"
+					srcSet="./assets/bg-main-mobile.png"
 				/>
 				<source
 					media="(max-width: 800px)"
-					srcSet="/assets/bg-main-tablet.png"
+					srcSet="./assets/bg-main-tablet.png"
 				/>
 				<img
-					src="/assets/bg-main-desktop.png"
+					src="./assets/bg-main-desktop.png"
 					alt="Background main pattern"
 					className="w-full"
 				/>
